@@ -15,7 +15,7 @@
 > It is called when the Controller calls the `dispatch` method.  
 > The parameters are coming from the Controller.
 
-> Within the `call` method you can use the `dispatch` method to call the corresponding [Database](Database.md).  
+> Within the `call` method you can use the `dispatch` method to call the corresponding [Database](https://github.com/BertschMario/NodeNet/wiki/Database).  
 > All the parameters will be forwarded to the Database.
 
 > The returned data will be forwarded to the dispatch method of the Controller.
