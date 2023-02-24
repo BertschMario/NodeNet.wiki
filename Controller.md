@@ -12,8 +12,8 @@
 > Within the Controller you need to define the `call` method.  
 > It is called when the request is received. 
 
-> The `call` method receives the [Server](https://github.com/BertschMario/NodeNet/wiki/Models) object as a parameter.  
-> The [Server](https://github.com/BertschMario/NodeNet/wiki/Models) object contains useful methods for handling requests and responses.
+> The `call` method receives the [Server](https://github.com/BertschMario/NodeNet/wiki/Models#servermodel) object as a parameter.  
+> The [Server](https://github.com/BertschMario/NodeNet/wiki/Models#servermodel) object contains useful methods for handling requests and responses.
 
 > Within the `call` method you can use the `dispatch` method to call the corresponding [Service](https://github.com/BertschMario/NodeNet/wiki/Service).  
 > All the parameters will be forwarded to the Service.
