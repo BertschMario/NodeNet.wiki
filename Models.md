@@ -1,7 +1,7 @@
 ## Models
 
 ### ServerModel
-> The ServerModel is the the main object inside the [Controller](Controller.md).  
+> The ServerModel is the the main object inside the [Controller](https://github.com/BertschMario/NodeNet/wiki/Controller).  
 > It contains useful methods/properties for handling requests and responses.
 > 
 > ### server.req
