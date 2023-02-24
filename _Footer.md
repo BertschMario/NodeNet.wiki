@@ -1,1 +1,0 @@
-- ### [Upcoming Features](https://github.com/BertschMario/NodeNet/wiki/Upcoming)
