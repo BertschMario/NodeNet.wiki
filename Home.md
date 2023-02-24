@@ -5,9 +5,3 @@
 - ### [Service](https://github.com/BertschMario/NodeNet/wiki/Service)
 - ### [Database](https://github.com/BertschMario/NodeNet/wiki/Database)
 - ### [Models](https://github.com/BertschMario/NodeNet/wiki/Models)
-
-___
-
-- ### [Upcoming Features](https://github.com/BertschMario/NodeNet/wiki/Upcoming)
-
-___
