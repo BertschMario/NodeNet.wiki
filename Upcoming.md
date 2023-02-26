@@ -1,4 +1,4 @@
-## Upcoming Features v0.1.0
+## Upcoming Features
 
 ### Server
 - [ ] More and individual Server Configurations
@@ -8,12 +8,6 @@
 
 
 ### Websockets
-- [ ] Websocket Support
-- [ ] Websocket Groups
+- [x] Websocket Support
+- [x] Websocket Groups
 - [ ] Integrated Websocket Authentication
-
----
-
-## Upcoming Features v0.2.0
-
-...

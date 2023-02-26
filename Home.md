@@ -4,5 +4,6 @@
 - ### [Controller](https://github.com/BertschMario/NodeNet/wiki/Controller)
 - ### [Service](https://github.com/BertschMario/NodeNet/wiki/Service)
 - ### [Database](https://github.com/BertschMario/NodeNet/wiki/Database)
+- ### [Websocket](https://github.com/BertschMario/NodeNet/wiki/Websocket)
 - ### [Models](https://github.com/BertschMario/NodeNet/wiki/Models)
 - ### [Upcoming Features](https://github.com/BertschMario/NodeNet/wiki/Upcoming)
