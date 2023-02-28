@@ -7,3 +7,7 @@
 - ### [Websocket](https://github.com/BertschMario/NodeNet/wiki/Websocket)
 - ### [Models](https://github.com/BertschMario/NodeNet/wiki/Models)
 - ### [Upcoming Features](https://github.com/BertschMario/NodeNet/wiki/Upcoming)
+
+---
+
+Start Server: (Inside project folder) `npm run start`
