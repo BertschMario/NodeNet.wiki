@@ -8,3 +8,7 @@
 - ### [Models](https://github.com/BertschMario/NodeNet/wiki/Models)
 - ### [Config](https://github.com/BertschMario/NodeNet/wiki/Config)
 - ### [Updates](https://github.com/BertschMario/NodeNet/wiki/Updates)
+
+---
+
+Start Server: (Inside project folder) `npm run start`
