@@ -6,4 +6,5 @@
 - ### [Database](https://github.com/BertschMario/NodeNet/wiki/Database)
 - ### [Websocket](https://github.com/BertschMario/NodeNet/wiki/Websocket)
 - ### [Models](https://github.com/BertschMario/NodeNet/wiki/Models)
-- ### [Upcoming Features](https://github.com/BertschMario/NodeNet/wiki/Upcoming)
+- ### [Config](https://github.com/BertschMario/NodeNet/wiki/Config)
+- ### [Updates](https://github.com/BertschMario/NodeNet/wiki/Updates)
